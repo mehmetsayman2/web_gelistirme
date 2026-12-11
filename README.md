@@ -3,7 +3,7 @@
 Yabancı dil kelimelerini **Leitner kutu sistemi** ile kalıcı olarak öğrenmeye yarayan bir web uygulaması.
 Kartlarını ekle; hangi kelimeyi ne zaman tekrar etmen gerektiğini Kelime Kutusu senin yerine hesaplasın.
 
-**Canlı demo:** _(yayına alındıktan sonra link buraya eklenecek)_
+**Canlı demo:** https://wordbox-kelimekutusu.netlify.app
 
 ![Ana sayfa](docs/screenshots/ana-sayfa.png)
 
@@ -86,7 +86,10 @@ docs/
 
 ## Yayına alma
 
-**Netlify:** Build komutu `npm run build`, yayın klasörü `dist`.
+Proje **Netlify**'da yayında: https://wordbox-kelimekutusu.netlify.app
+
+`npm run build` ile üretilen `dist` klasörü [Netlify Drop](https://app.netlify.com/drop) ile yüklendi.
+GitHub'a bağlanarak yayınlamak için build komutu `npm run build`, yayın klasörü `dist` olarak ayarlanır.
 Sayfa yenilendiğinde 404 almamak için `public/_redirects` dosyası eklendi.
 
 **Vercel:** Framework olarak "Vite" seçilir. Yönlendirme ayarı `vercel.json` dosyasında.
