@@ -128,7 +128,10 @@ README ve bu günlüğün ilk taslağını yapay zeka hazırladı.
 
 ## Kendi değerlendirmem
 
-> *Bu bölümü kendi cümlelerinle doldur: yapay zekanın ürettiği kodda neyi inceledin, neyi değiştirdin, ne öğrendin?*
-
-- 
-- 
+- Proje fikrini ben seçtim. Kelime ezberlemekte zorlandığım için Kelime Kutusu'nu yapmak istedim, Leitner sistemini de bu proje sayesinde öğrendim.
+- Uygulamayı kendim kullanarak test ettim. İlk eklenen örnek kelimeler çok zordu, bu yüzden orta seviye (B1-B2) kelimelerle değiştirttim.
+- Kart animasyonları benim fikrimdi. Doğru cevapta kartın devrilmesi, yanlışta sallanması uygulamayı daha keyifli hale getirdi.
+- Yapay zekanın yazdığı kod her zaman ilk seferde doğru çalışmadı. Görünmeyen butonlar ve çalışmayan komutlar gibi hataları test ederken fark edip düzelttirdim.
+- Netlify'a site yayınlamayı ilk kez bu projede öğrendim.
+- GitHub hesabım işaretlendiği için repo dışarıdan görünmüyordu, bu yüzden projeyi yeni bir hesaba taşıdım.
+- Yapay zeka işimi çok hızlandırdı ama ne istediğimi net söylemem ve sonucu kontrol etmem gerekiyordu.
