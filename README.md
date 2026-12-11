@@ -53,7 +53,7 @@ Böylece zorlandığın kelimeler sık, iyi bildiklerin seyrek karşına çıkar
 Gereksinim: [Node.js](https://nodejs.org) 20 veya üzeri.
 
 ```bash
-git clone https://github.com/mehmetsayman/web_gelistirme.git
+git clone https://github.com/mehmetsayman2/web_gelistirme.git
 cd web_gelistirme
 npm install
 npm run dev
